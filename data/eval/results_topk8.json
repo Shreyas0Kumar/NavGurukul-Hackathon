@@ -1,0 +1,24 @@
+{
+  "questions": 30,
+  "recall_at_8": 0.767,
+  "recall_at_1": 0.5,
+  "mrr": 0.596,
+  "citation_accuracy": 0.6,
+  "hallucination_rate": 0.1,
+  "judged": 30,
+  "latency_ms": {
+    "measured_on": 30,
+    "excluded_rate_limited": 0,
+    "p50": 2438,
+    "p95": 2817,
+    "mean": 2543,
+    "max": 7459
+  },
+  "config": {
+    "model": "gemini-3.1-flash-lite",
+    "embed_model": "BAAI/bge-small-en-v1.5",
+    "top_k_ann": 20,
+    "top_k_final": 8,
+    "rerank_enabled": true
+  }
+}

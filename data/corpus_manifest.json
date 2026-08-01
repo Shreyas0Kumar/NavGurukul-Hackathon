@@ -1,0 +1,110 @@
+[
+  {
+    "filename": "biology_2e.pdf",
+    "url": "https://archive.org/download/Biology2e/Biology2e-OP.pdf",
+    "pages": 1578,
+    "has_text_layer": true,
+    "needs_ocr": false,
+    "size_mb": 227.6,
+    "meets_min_pages": true
+  },
+  {
+    "filename": "business_ethics.pdf",
+    "url": "https://archive.org/download/BusinessEthics/BusinessEthics-OP_r0iTgqn.pdf",
+    "pages": 377,
+    "has_text_layer": true,
+    "needs_ocr": false,
+    "size_mb": 42.3,
+    "meets_min_pages": true
+  },
+  {
+    "filename": "college_physics.pdf",
+    "url": "https://archive.org/download/CollegePhysics_201811/CollegePhysics-OP_uZAa6O0.pdf",
+    "pages": 1424,
+    "has_text_layer": true,
+    "needs_ocr": false,
+    "size_mb": 105.4,
+    "meets_min_pages": true
+  },
+  {
+    "filename": "fed_annual_report_2023.pdf",
+    "url": "https://www.federalreserve.gov/publications/files/2023-annual-report.pdf",
+    "pages": 222,
+    "has_text_layer": true,
+    "needs_ocr": false,
+    "size_mb": 2.3,
+    "meets_min_pages": true
+  },
+  {
+    "filename": "financial_accounting.pdf",
+    "url": "https://archive.org/download/FinancialAccounting_201906/FinancialAccounting-OP_VzAhRvu.pdf",
+    "pages": 1055,
+    "has_text_layer": true,
+    "needs_ocr": false,
+    "size_mb": 160.2,
+    "meets_min_pages": true
+  },
+  {
+    "filename": "nist_sp_800_53.pdf",
+    "url": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-53r5.pdf",
+    "pages": 492,
+    "has_text_layer": true,
+    "needs_ocr": false,
+    "size_mb": 6.1,
+    "meets_min_pages": true
+  },
+  {
+    "filename": "precalculus.pdf",
+    "url": "https://archive.org/download/Precalculus/Precalculus-OP_88kwxYo.pdf",
+    "pages": 1156,
+    "has_text_layer": true,
+    "needs_ocr": false,
+    "size_mb": 82.6,
+    "meets_min_pages": true
+  },
+  {
+    "filename": "principles_of_management.pdf",
+    "url": "https://archive.org/download/PrinciplesofManagement/PrinciplesofManagement-OP_ulIS5L6.pdf",
+    "pages": 673,
+    "has_text_layer": true,
+    "needs_ocr": false,
+    "size_mb": 51.1,
+    "meets_min_pages": true
+  },
+  {
+    "filename": "scanned_origin_of_species.pdf",
+    "url": "https://archive.org/download/onoriginofspecie00darw/onoriginofspecie00darw.pdf (text layer stripped by scripts/make_scanned.py)",
+    "pages": 220,
+    "has_text_layer": false,
+    "needs_ocr": true,
+    "size_mb": 87.4,
+    "meets_min_pages": true
+  },
+  {
+    "filename": "sociology_2e.pdf",
+    "url": "https://archive.org/download/IntroductionToSociology2e/IntroductionToSociology2e-OP_oAii5Yb.pdf",
+    "pages": 509,
+    "has_text_layer": true,
+    "needs_ocr": false,
+    "size_mb": 35.8,
+    "meets_min_pages": true
+  },
+  {
+    "filename": "university_physics_vol2.pdf",
+    "url": "https://archive.org/download/UniversityPhysicsVolume2/UniversityPhysicsVolume2-OP.pdf",
+    "pages": 820,
+    "has_text_layer": true,
+    "needs_ocr": false,
+    "size_mb": 53.6,
+    "meets_min_pages": true
+  },
+  {
+    "filename": "us_history.pdf",
+    "url": "https://archive.org/download/USHistory_201905/USHistory-OP_tkj0lZo.pdf",
+    "pages": 1046,
+    "has_text_layer": true,
+    "needs_ocr": false,
+    "size_mb": 113.9,
+    "meets_min_pages": true
+  }
+]

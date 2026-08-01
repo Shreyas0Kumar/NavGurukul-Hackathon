@@ -1,0 +1,155 @@
+{
+  "docs": 12,
+  "pages": 9572,
+  "chunks": 9218,
+  "ocr_pages": 275,
+  "vectors_in_db": 9218,
+  "seconds": 1736.0,
+  "per_doc": [
+    {
+      "filename": "biology_2e.pdf",
+      "doc_id": "biology_2e",
+      "pages": 1578,
+      "chunks": 1399,
+      "ocr_pages": 8,
+      "langs": [
+        "en",
+        "es"
+      ],
+      "seconds": 137.2
+    },
+    {
+      "filename": "business_ethics.pdf",
+      "doc_id": "business_ethics",
+      "pages": 377,
+      "chunks": 366,
+      "ocr_pages": 3,
+      "langs": [
+        "de",
+        "en"
+      ],
+      "seconds": 35.4
+    },
+    {
+      "filename": "college_physics.pdf",
+      "doc_id": "college_physics",
+      "pages": 1424,
+      "chunks": 1485,
+      "ocr_pages": 5,
+      "langs": [
+        "de",
+        "en"
+      ],
+      "seconds": 144.8
+    },
+    {
+      "filename": "fed_annual_report_2023.pdf",
+      "doc_id": "fed_annual_report_2023",
+      "pages": 222,
+      "chunks": 216,
+      "ocr_pages": 1,
+      "langs": [
+        "en"
+      ],
+      "seconds": 26.0
+    },
+    {
+      "filename": "financial_accounting.pdf",
+      "doc_id": "financial_accounting",
+      "pages": 1055,
+      "chunks": 699,
+      "ocr_pages": 12,
+      "langs": [
+        "en"
+      ],
+      "seconds": 89.1
+    },
+    {
+      "filename": "nist_sp_800_53.pdf",
+      "doc_id": "nist_sp_800_53",
+      "pages": 492,
+      "chunks": 462,
+      "ocr_pages": 0,
+      "langs": [
+        "en",
+        "pt"
+      ],
+      "seconds": 40.5
+    },
+    {
+      "filename": "precalculus.pdf",
+      "doc_id": "precalculus",
+      "pages": 1156,
+      "chunks": 1635,
+      "ocr_pages": 2,
+      "langs": [
+        "ca",
+        "el",
+        "en",
+        "es",
+        "fr",
+        "lt",
+        "so"
+      ],
+      "seconds": 150.7
+    },
+    {
+      "filename": "principles_of_management.pdf",
+      "doc_id": "principles_of_management",
+      "pages": 673,
+      "chunks": 597,
+      "ocr_pages": 3,
+      "langs": [
+        "en"
+      ],
+      "seconds": 54.5
+    },
+    {
+      "filename": "scanned_origin_of_species.pdf",
+      "doc_id": "scanned_origin_of_species",
+      "pages": 220,
+      "chunks": 158,
+      "ocr_pages": 220,
+      "langs": [
+        "en"
+      ],
+      "seconds": 834.6
+    },
+    {
+      "filename": "sociology_2e.pdf",
+      "doc_id": "sociology_2e",
+      "pages": 509,
+      "chunks": 570,
+      "ocr_pages": 2,
+      "langs": [
+        "en"
+      ],
+      "seconds": 54.2
+    },
+    {
+      "filename": "university_physics_vol2.pdf",
+      "doc_id": "university_physics_vol2",
+      "pages": 820,
+      "chunks": 728,
+      "ocr_pages": 9,
+      "langs": [
+        "ca",
+        "en",
+        "so",
+        "sv"
+      ],
+      "seconds": 74.7
+    },
+    {
+      "filename": "us_history.pdf",
+      "doc_id": "us_history",
+      "pages": 1046,
+      "chunks": 903,
+      "ocr_pages": 10,
+      "langs": [
+        "en"
+      ],
+      "seconds": 94.2
+    }
+  ]
+}

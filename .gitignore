@@ -1,0 +1,23 @@
+# secrets — never commit, contains GOOGLE_API_KEY
+.env
+
+# python
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.ruff_cache/
+
+# corpus and index: ~2.2 GB, reproducible from scripts/ + corpus_manifest.json
+data/pdfs/
+data/_*.pdf
+qdrant_storage/
+
+# runtime
+*.log
+.streamlit/
+
+# uv.lock IS committed on purpose — it pins the exact dependency versions
+
+# windows crash dumps
+*.stackdump
